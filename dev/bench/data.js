@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795777355723,
+  "lastUpdate": 1796291367733,
   "repoUrl": "https://github.com/histolab/histolab",
   "entries": {
     "Python Benchmark with pytest-benchmark": [
@@ -32469,6 +32469,72 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 1.9696214007762161e-7",
             "extra": "mean: 13.569210503999443 usec\nrounds: 250"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "98marcolini@gmail.com",
+            "name": "Alessia Marcolini",
+            "username": "alessiamarcolini"
+          },
+          "distinct": true,
+          "id": "437c77d85e78146b720212b4b32657280f9182d9",
+          "message": "build(deps-dev): bump coverage from 7.17.5 to 7.18.0\n\nBumps [coverage](https://github.com/coveragepy/coveragepy) from 7.17.5 to 7.18.0.\n- [Release notes](https://github.com/coveragepy/coveragepy/releases)\n- [Changelog](https://github.com/coveragepy/coveragepy/blob/main/CHANGES.rst)\n- [Commits](https://github.com/coveragepy/coveragepy/compare/7.17.5...7.18.0)\n\n---\nupdated-dependencies:\n- dependency-name: coverage\n  dependency-version: 7.18.0\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-03T10:48:11+01:00",
+          "tree_id": "bfbc87fdd8072bbb19938ff25eaad2d1e7c6eb5e",
+          "url": "https://github.com/histolab/histolab/commit/437c77d85e78146b720212b4b32657280f9182d9"
+        },
+        "date": 1796291366092,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksFilterUtil::test_mask_difference",
+            "value": 13.526952443884552,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0022804303985530247",
+            "extra": "mean: 73.92648152999854 msec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksFilterUtil::test_mask_percent",
+            "value": 645.2397762898904,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00006365294620903408",
+            "extra": "mean: 1.5498114603999937 msec\nrounds: 50"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_apply_mask_image",
+            "value": 3278.6473877777707,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000010445659843694979",
+            "extra": "mean: 305.00382679998665 usec\nrounds: 50"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image0]",
+            "value": 80125.14419360583,
+            "unit": "iter/sec",
+            "range": "stddev: 4.115183336644538e-7",
+            "extra": "mean: 12.48047676000067 usec\nrounds: 250"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image1]",
+            "value": 64969.44031656152,
+            "unit": "iter/sec",
+            "range": "stddev: 3.6082210087972987e-7",
+            "extra": "mean: 15.3918518480001 usec\nrounds: 250"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image2]",
+            "value": 71548.77656222928,
+            "unit": "iter/sec",
+            "range": "stddev: 1.6454740914162256e-7",
+            "extra": "mean: 13.976479375999588 usec\nrounds: 250"
           }
         ]
       }
