@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796291367733,
+  "lastUpdate": 1796388703469,
   "repoUrl": "https://github.com/histolab/histolab",
   "entries": {
     "Python Benchmark with pytest-benchmark": [
@@ -32535,6 +32535,72 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 1.6454740914162256e-7",
             "extra": "mean: 13.976479375999588 usec\nrounds: 250"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "98marcolini@gmail.com",
+            "name": "Alessia Marcolini",
+            "username": "alessiamarcolini"
+          },
+          "distinct": true,
+          "id": "5a4a869871009ca9ee9c38e2897434f16d0ac450",
+          "message": "build(deps): update pandas requirement from >=3.1.1 to >=3.1.2\n\nUpdates the requirements on [pandas](https://github.com/pandas-dev/pandas) to permit the latest version.\n- [Release notes](https://github.com/pandas-dev/pandas/releases)\n- [Commits](https://github.com/pandas-dev/pandas/compare/v3.1.1...v3.1.2)\n\n---\nupdated-dependencies:\n- dependency-name: pandas\n  dependency-version: 3.1.2\n  dependency-type: direct:production\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-04T12:50:35Z",
+          "tree_id": "60b426283eb59c5ebef2a5471c67d142dd6fd8b4",
+          "url": "https://github.com/histolab/histolab/commit/5a4a869871009ca9ee9c38e2897434f16d0ac450"
+        },
+        "date": 1796388701755,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksFilterUtil::test_mask_difference",
+            "value": 10.341209538605904,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0018760639911729782",
+            "extra": "mean: 96.70048713999947 msec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksFilterUtil::test_mask_percent",
+            "value": 553.3597604511913,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00003868409903102502",
+            "extra": "mean: 1.8071426068000194 msec\nrounds: 50"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_apply_mask_image",
+            "value": 1625.5339983218,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000017954681464984375",
+            "extra": "mean: 615.1824576000251 usec\nrounds: 50"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image0]",
+            "value": 73050.0569472544,
+            "unit": "iter/sec",
+            "range": "stddev: 6.027464748518891e-7",
+            "extra": "mean: 13.689243263999742 usec\nrounds: 250"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image1]",
+            "value": 58859.446831149355,
+            "unit": "iter/sec",
+            "range": "stddev: 5.595658968685067e-7",
+            "extra": "mean: 16.989626199999975 usec\nrounds: 250"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image2]",
+            "value": 67432.15156009796,
+            "unit": "iter/sec",
+            "range": "stddev: 5.421143938240638e-7",
+            "extra": "mean: 14.829721088000042 usec\nrounds: 250"
           }
         ]
       }
