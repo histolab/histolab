@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796388703469,
+  "lastUpdate": 1796640070387,
   "repoUrl": "https://github.com/histolab/histolab",
   "entries": {
     "Python Benchmark with pytest-benchmark": [
@@ -32601,6 +32601,72 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 5.421143938240638e-7",
             "extra": "mean: 14.829721088000042 usec\nrounds: 250"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "98marcolini@gmail.com",
+            "name": "Alessia Marcolini",
+            "username": "alessiamarcolini"
+          },
+          "distinct": true,
+          "id": "23d481be11d85ed0df1b661befdeefc15902d2e1",
+          "message": "build(deps-dev): bump filelock from 4.2.1 to 4.3.0\n\nBumps [filelock](https://github.com/tox-dev/filelock) from 4.2.1 to 4.3.0.\n- [Release notes](https://github.com/tox-dev/filelock/releases)\n- [Changelog](https://github.com/tox-dev/filelock/blob/main/docs/changelog.rst)\n- [Commits](https://github.com/tox-dev/filelock/compare/4.2.1...4.3.0)\n\n---\nupdated-dependencies:\n- dependency-name: filelock\n  dependency-version: 4.3.0\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-07T10:40:04Z",
+          "tree_id": "a7134e4e11d5693bb7d5a9ce2db9e92a5776bef4",
+          "url": "https://github.com/histolab/histolab/commit/23d481be11d85ed0df1b661befdeefc15902d2e1"
+        },
+        "date": 1796640068749,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksFilterUtil::test_mask_difference",
+            "value": 13.330070931773372,
+            "unit": "iter/sec",
+            "range": "stddev: 0.001620887348595256",
+            "extra": "mean: 75.01835550000067 msec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksFilterUtil::test_mask_percent",
+            "value": 677.2282888847188,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000175818805339489",
+            "extra": "mean: 1.4766069527999661 msec\nrounds: 50"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_apply_mask_image",
+            "value": 4044.5193543704013,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000066602309141086314",
+            "extra": "mean: 247.248167800069 usec\nrounds: 50"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image0]",
+            "value": 102695.28431954692,
+            "unit": "iter/sec",
+            "range": "stddev: 1.8046379950651446e-7",
+            "extra": "mean: 9.73754546400005 usec\nrounds: 250"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image1]",
+            "value": 82799.62851104085,
+            "unit": "iter/sec",
+            "range": "stddev: 2.74069184390626e-7",
+            "extra": "mean: 12.077348872001949 usec\nrounds: 250"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image2]",
+            "value": 94348.77781967375,
+            "unit": "iter/sec",
+            "range": "stddev: 2.4607764983032336e-7",
+            "extra": "mean: 10.598971423999501 usec\nrounds: 250"
           }
         ]
       }
