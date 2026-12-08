@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796640070387,
+  "lastUpdate": 1796722692840,
   "repoUrl": "https://github.com/histolab/histolab",
   "entries": {
     "Python Benchmark with pytest-benchmark": [
@@ -32667,6 +32667,72 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 2.4607764983032336e-7",
             "extra": "mean: 10.598971423999501 usec\nrounds: 250"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "66853113+pre-commit-ci[bot]@users.noreply.github.com",
+            "name": "pre-commit-ci[bot]",
+            "username": "pre-commit-ci[bot]"
+          },
+          "committer": {
+            "email": "98marcolini@gmail.com",
+            "name": "Alessia Marcolini",
+            "username": "alessiamarcolini"
+          },
+          "distinct": true,
+          "id": "015cc8b21a45a50982e231112e9a4de5ca7b7207",
+          "message": "[pre-commit.ci] auto fixes from pre-commit.com hooks\n\nfor more information, see https://pre-commit.ci",
+          "timestamp": "2026-12-08T09:37:19Z",
+          "tree_id": "b9f08d2ee3d8ff16837437c70068054609b0a4a3",
+          "url": "https://github.com/histolab/histolab/commit/015cc8b21a45a50982e231112e9a4de5ca7b7207"
+        },
+        "date": 1796722691719,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksFilterUtil::test_mask_difference",
+            "value": 14.661877451000311,
+            "unit": "iter/sec",
+            "range": "stddev: 0.002839007025189865",
+            "extra": "mean: 68.20408936999911 msec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksFilterUtil::test_mask_percent",
+            "value": 673.3190217938993,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00008184541591994267",
+            "extra": "mean: 1.4851800819999652 msec\nrounds: 50"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_apply_mask_image",
+            "value": 4483.7123186682875,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000055636266457171815",
+            "extra": "mean: 223.0294740000204 usec\nrounds: 50"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image0]",
+            "value": 109275.04576043342,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000012729995267121234",
+            "extra": "mean: 9.151220144005492 usec\nrounds: 250"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image1]",
+            "value": 89553.11111204981,
+            "unit": "iter/sec",
+            "range": "stddev: 3.5812701390584785e-7",
+            "extra": "mean: 11.166557896004178 usec\nrounds: 250"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image2]",
+            "value": 102915.3868312128,
+            "unit": "iter/sec",
+            "range": "stddev: 7.116137003093446e-7",
+            "extra": "mean: 9.71672002399464 usec\nrounds: 250"
           }
         ]
       }
