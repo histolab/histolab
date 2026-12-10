@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796722692840,
+  "lastUpdate": 1796908203106,
   "repoUrl": "https://github.com/histolab/histolab",
   "entries": {
     "Python Benchmark with pytest-benchmark": [
@@ -32733,6 +32733,72 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 7.116137003093446e-7",
             "extra": "mean: 9.71672002399464 usec\nrounds: 250"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "98marcolini@gmail.com",
+            "name": "Alessia Marcolini",
+            "username": "alessiamarcolini"
+          },
+          "distinct": true,
+          "id": "09aab45c2e0505bdc9b46930a39b6b4dba5e7f7a",
+          "message": "build(deps-dev): bump black from 26.10.1 to 26.12.0\n\nBumps [black](https://github.com/psf/black) from 26.10.1 to 26.12.0.\n- [Release notes](https://github.com/psf/black/releases)\n- [Changelog](https://github.com/psf/black/blob/main/CHANGES.md)\n- [Commits](https://github.com/psf/black/compare/26.10.1...26.12.0)\n\n---\nupdated-dependencies:\n- dependency-name: black\n  dependency-version: 26.12.0\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-10T13:08:58Z",
+          "tree_id": "eeda24baf4fe19fc7a6570429790e9d3c7fff385",
+          "url": "https://github.com/histolab/histolab/commit/09aab45c2e0505bdc9b46930a39b6b4dba5e7f7a"
+        },
+        "date": 1796908201320,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksFilterUtil::test_mask_difference",
+            "value": 14.042780683699748,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0007073197629510378",
+            "extra": "mean: 71.2109675800005 msec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksFilterUtil::test_mask_percent",
+            "value": 681.6159929508145,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00003480099744266665",
+            "extra": "mean: 1.4671017264000141 msec\nrounds: 50"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_apply_mask_image",
+            "value": 3515.739390074392,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000062878549969968665",
+            "extra": "mean: 284.4351896000006 usec\nrounds: 50"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image0]",
+            "value": 80970.60823212036,
+            "unit": "iter/sec",
+            "range": "stddev: 1.1354729645240402e-7",
+            "extra": "mean: 12.350160407999851 usec\nrounds: 250"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image1]",
+            "value": 65432.7620914296,
+            "unit": "iter/sec",
+            "range": "stddev: 1.7497077856813234e-7",
+            "extra": "mean: 15.282863936000354 usec\nrounds: 250"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image2]",
+            "value": 73092.46334201941,
+            "unit": "iter/sec",
+            "range": "stddev: 1.3835676630340172e-7",
+            "extra": "mean: 13.681301112000142 usec\nrounds: 250"
           }
         ]
       }
