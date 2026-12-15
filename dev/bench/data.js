@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796908203106,
+  "lastUpdate": 1797326713792,
   "repoUrl": "https://github.com/histolab/histolab",
   "entries": {
     "Python Benchmark with pytest-benchmark": [
@@ -32799,6 +32799,72 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 1.3835676630340172e-7",
             "extra": "mean: 13.681301112000142 usec\nrounds: 250"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "98marcolini@gmail.com",
+            "name": "Alessia Marcolini",
+            "username": "alessiamarcolini"
+          },
+          "distinct": true,
+          "id": "c855130da9aa9531417f17238d403e7f387b6a44",
+          "message": "build(deps-dev): bump pytest-xdist from 3.8.0 to 3.9.0\n\nBumps [pytest-xdist](https://github.com/pytest-dev/pytest-xdist) from 3.8.0 to 3.9.0.\n- [Release notes](https://github.com/pytest-dev/pytest-xdist/releases)\n- [Changelog](https://github.com/pytest-dev/pytest-xdist/blob/master/CHANGELOG.rst)\n- [Commits](https://github.com/pytest-dev/pytest-xdist/compare/v3.8.0...v3.9.0)\n\n---\nupdated-dependencies:\n- dependency-name: pytest-xdist\n  dependency-version: 3.9.0\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-15T09:23:36Z",
+          "tree_id": "fb334a52553363213686794fc8b40da2060f981a",
+          "url": "https://github.com/histolab/histolab/commit/c855130da9aa9531417f17238d403e7f387b6a44"
+        },
+        "date": 1797326712251,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksFilterUtil::test_mask_difference",
+            "value": 11.921795122707767,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0009259810621402582",
+            "extra": "mean: 83.87998533000058 msec\nrounds: 100"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksFilterUtil::test_mask_percent",
+            "value": 462.9835329783795,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00009290834917326905",
+            "extra": "mean: 2.1599040328000143 msec\nrounds: 50"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_apply_mask_image",
+            "value": 2666.353284121383,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000015079012131335918",
+            "extra": "mean: 375.0440746000095 usec\nrounds: 50"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image0]",
+            "value": 47533.36961665901,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000013402479601995576",
+            "extra": "mean: 21.03785210399917 usec\nrounds: 250"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image1]",
+            "value": 37451.03133466603,
+            "unit": "iter/sec",
+            "range": "stddev: 5.259662656100644e-7",
+            "extra": "mean: 26.701534359999414 usec\nrounds: 250"
+          },
+          {
+            "name": "tests/benchmarks/test_benchmarks.py::TestDescribeBenchmarksUtil::test_np_to_pil[image2]",
+            "value": 39100.01425208089,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000021989330555200083",
+            "extra": "mean: 25.575438247999614 usec\nrounds: 250"
           }
         ]
       }
